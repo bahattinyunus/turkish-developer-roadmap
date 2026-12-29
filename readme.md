@@ -1,8 +1,5 @@
 # 🇹🇷 TurkishDevRoadmap
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![TurkishDevRoadmap Banner](assets/banner.png)
 
 > **Türkiye'nin En Kapsamlı ve İnteraktif Yazılımcı Yol Haritası**  
